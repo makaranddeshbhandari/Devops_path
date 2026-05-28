@@ -1,0 +1,143 @@
+:root {
+  --primary-color: #1B5E20;
+  --primary-light: #2E7D32;
+  --accent-color: #FF8F00;
+  --bg-color: #F8F9FA;
+  --card-bg: #FFFFFF;
+  --text-dark: #212529;
+  --text-light: #6C757D;
+  --border-color: #DEE2E6;
+
+  --morning-color: #FFB300;
+  --lunch-color: #43A047;
+  --dinner-color: #1E88E5;
+  --snack-color: #8E24AA;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+input, select {
+  font-family: inherit;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.flat-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.button-primary {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+.button-primary:hover {
+  opacity: 0.9;
+}
+
+.button-secondary {
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.button-secondary:hover {
+  background-color: #E8F5E9;
+}
+
+.button-accent {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.text-green { color: #2E7D32; }
+.text-amber { color: #FF8F00; }
+.text-gray { color: #6C757D; }
+
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+  min-height: 100vh;
+}
+
+.progress-bar-bg {
+  background: var(--border-color);
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+.progress-bar-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.ring-chart {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.ring-chart::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  background: var(--card-bg);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.ring-content {
+  position: relative;
+  z-index: 2;
+  color: var(--text-dark);
+}
+
+.pill-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 12px;
+  background: #E8F5E9;
+  color: #1B5E20;
+}
+.pill-badge.weekly {
+  background: #FFF3E0;
+  color: #E65100;
+}
